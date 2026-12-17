@@ -15,7 +15,7 @@ from dataclasses import dataclass
 from pathlib import PurePosixPath
 from typing import Any
 
-DEFAULT_CURRENT_VERSION = 257
+DEFAULT_CURRENT_VERSION = 273
 DEFAULT_OTA_SITE = "https://discpick.fiio.net"
 REQUEST_TIMEOUT_SECONDS = 15
 MAX_RESPONSE_BYTES = 1 << 20
