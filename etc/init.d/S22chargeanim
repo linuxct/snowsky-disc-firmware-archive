@@ -1,0 +1,11 @@
+#!/bin/sh
+
+# 等 /usr/data 挂载后，在应用服务启动前显示充电界面。
+mark=/usr/data/power_off_mark
+
+if [ "$1" = start ] && [ -f "$mark" ]; then
+    if [ -x /usr/bin/charge_anim ]; then
+        /usr/bin/charge_anim > /usr/data/charge_anim.log 2>&1
+    fi
+    rm -f "$mark"
+fi

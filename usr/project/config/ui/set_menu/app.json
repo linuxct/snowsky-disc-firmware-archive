@@ -1,0 +1,115 @@
+{
+    "label": {
+        "zh": {
+            "obj_items": [
+                "分类播放",
+                "设置",
+                "文件浏览",
+                "正在播放",
+                "流媒体",
+                "第三方应用"
+            ]
+        },
+        "tw": {
+            "obj_items": [
+                "歌曲分類",
+                "設定",
+                "瀏覽檔案",
+                "正在播放",
+                "串流媒體",
+                "第三方應用程式"
+            ]
+        },
+        "en": {
+            "obj_items": [
+                "Library",
+                "Settings",
+                "Browse files",
+                "Now playing",
+                "Streaming",
+                "Third-party app"
+            ]
+        },
+        "ja": {
+            "obj_items": [
+                "カテゴリ",
+                "設定",                
+                "ファイルを見る",
+                "再生中",
+                "ストリーミング",
+                "外部アプリ"
+            ]
+        },
+        "krd": {
+            "obj_items": [
+                "카테고리",
+                "설정",                
+                "파일 찾아보기",
+                "재생 중",
+                "스트리밍",
+                "외부 앱"
+            ]
+        },
+        "sp": {
+            "obj_items": [
+                "Categoria",
+                "Ajustes",                
+                "Carpetas",
+                "Reproducción actual",
+                "Streaming",
+                "App de terceros"
+            ]
+        },
+        "po": {
+            "obj_items": [
+                "Kategoria",
+                "Ustawienia",                
+                "Przeglądaj pliki",
+                "Obecnie odtwarzane",
+                "Strumieniowanie",
+                "Aplikacja zewnętrzna"
+            ]
+        },
+        "it": {
+            "obj_items": [
+                "Categoria",
+                "Impostazioni",                
+                "Sfoglia file",
+                "In riproduzione",
+                "Streaming",
+                "App di terze parti"
+            ]
+        },
+        "ge": {
+            "obj_items": [
+                "Kategorie",
+                "Einstellungen",                
+                "Dateien durchsuchen",
+                "Wird abgespielt",
+                "Streaming",
+                "Drittanbieter-App"
+            ]
+        },
+        "fr": {
+            "obj_items": [
+                "Catégorie",
+                "Paramètres",                
+                "Parcourir les fichiers",
+                "En cours de lecture",
+                "Streaming",
+                "Application tierce"
+            ]
+        },
+        "ru": {
+            "obj_items": [
+                "Категории",
+                "Настройки",                
+                "Обзор файлов",
+                "Сейчас играет",
+                "Потоковое воспроизведение",
+                "Стороннее приложение"
+            ]
+        }
+        
+    }
+}
